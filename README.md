@@ -31,6 +31,16 @@
 
 已经装过其他版本？请先用原版本的卸载程序移除旧配音，再安装标准版。
 
+### 安装时提示「已有其他配音桥或 UE4SS」
+
+**[下载配音冲突助手 1.0.0（可选）](https://github.com/Diconiconi/WanderingSword-Voice/releases/download/v0.1.7/WS-Voice-ConflictHelper-1.0.0.zip)**　正常安装的玩家可以跳过。已有 0.1.7 配音包的玩家无需重新下载。
+
+1. 退出游戏、安装器和配音设置，解压并运行 **配音冲突助手.exe**，确认游戏目录。
+2. 核对助手列出的 `dwmapi.dll` 或 `ue4ss`。如果愿意暂时停用依赖原框架的 MOD，点 **备份并停用原框架**。完成后运行原配音包里的 **安装配音.exe**。
+3. 请保留 `Wandering_Sword\Binaries\Win64\YJVoice-Backup`。要用回原有 MOD，请先卸载配音，再打开助手点 **恢复原框架**。
+
+助手不会合并两套框架。手动改名的备份仍需自行恢复。遇到旧配音残留、同名文件或备份校验失败，请勿强行覆盖。详见[助手使用说明](tools/ConflictHelper.txt)。
+
 ## 游戏内使用
 
 打开 **配音设置.exe**，可以调节对白音量、播放倍速和自动播放。点击右上角的主题名称，可在三种界面之间切换。调整对白音量不会改变游戏音乐。
@@ -87,6 +97,8 @@
 .\build.ps1
 .\build.ps1 -CompileOnly
 .\tests\run.ps1 -SkipUI
+.\tools\Build-ConflictHelper.ps1
+.\tests\test_conflicts.ps1
 ```
 
 Python 环境已安装 `lupa` 时，可运行 `python -B .\tests\test_lua.py` 做离线连播测试。维护者构建完整客户端还需要与发行版一致的清单和资源目录，详见 [build.ps1](build.ps1)。
