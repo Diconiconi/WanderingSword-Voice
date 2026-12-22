@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 416" width="720" height="416">
+<defs>
+<filter id="crimp" x="-10%" y="-10%" width="120%" height="120%">
+<feTurbulence type="fractalNoise" baseFrequency=".39 .54" numOctaves="4" seed="12" result="f"/>
+<feDisplacementMap in="SourceGraphic" in2="f" scale="2.2" xChannelSelector="R" yChannelSelector="G"/>
+</filter>
+<path id="s" d="M6 -7Q-6 -8 -28 -19Q-54 -34 -83 -38C-69 -32 -59 -27 -53 -20L-65 -24Q-55 -18 -50 -13L-55 -15Q-51 -11 -48 -9Q-67 -6 -99 4Q-74 0 -58 2L-68 6Q-49 2 -40 3Q-24 9 4 10Q26 37 42 54Q45 44 53 48L52 45Q60 52 66 51Q76 67 83 93C85 67 78 45 66 29Q54 13 26 0Q36 -1 40 -9Q46 -12 47 -18L55 -20L46 -21Q37 -28 27 -21Q20 -17 15 -13Q12 -35 0 -59Q-16 -82 -55 -96Q-34 -81 -29 -68L-34 -70Q-27 -59 -26 -52L-30 -55Q-24 -44 -24 -38Q-22 -25 -6 -16Z"/>
+</defs>
+<g filter="url(#crimp)">
+<circle cx="71" cy="210" r="178" fill="#bc301c"/>
+<g fill="#211e18">
+<use href="#s" transform="translate(179 164) rotate(-23) scale(1.02)"/>
+<use href="#s" transform="translate(98 279) rotate(14) scale(.44)"/>
+<use href="#s" transform="translate(243 46) rotate(-13) scale(.19)"/>
+</g>
+<g fill="#131513">
+<path d="M-10 425L-20 299Q118 302 290 205Q229 247 131 290Q197 265 213 256L83 322Q144 307 259 252Q122 316 66 362L29 398L20 425Z"/>
+<path d="M-14 407Q97 337 239 280Q138 330 106 364Q135 343 189 324Q118 352 58 422H-10Z"/>
+<path d="M-2 283C95 287 162 259 235 229Q167 265 -5 305Z"/>
+<path d="M-8 427Q163 331 315 314C224 331 170 352 116 392L137 384L66 440Z"/>
+<path d="M-10 200Q43 214 125 203L74 219Q118 214 215 185Q125 229 15 233L-9 239Z"/>
+</g>
+<g fill="none" stroke="#171815" stroke-width="1.6">
+<path d="M-10 275Q131 292 285 206M-10 300 Q168 284 279 215M-6 416Q83 375 218 302 M-11 251 Q133 265 255 201 M-18 198Q40 222 238 176"/>
+</g>
+<g stroke="#f6efe1" fill="none" stroke-width="1">
+<path d="M-10 382Q63 351 216 286M-18 339Q142 308 203 261M-7 313Q38 319 242 239M-8 402L144 326M-17 376L187 267M-13 225 Q65 232 103 219"/>
+</g>
+<path d="M-6 178Q117 200 276 131Q140 199 -6 185ZM-6 112Q58 131 110 121L12 134Z" fill="#f4ecde"/>
+</g>
+</svg>

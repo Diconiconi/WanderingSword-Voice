@@ -1,33 +1,41 @@
 # 逸剑风云决 · 国语配音
 
-为《逸剑风云决》制作的非官方中文语音模组。对白采用九十年代港剧国语武侠配音风格，日常对话和重要过场分别使用 Fish Audio Drama 3 与 Seed Audio 生成。
+**[下载标准版 0.1.6](https://github.com/Diconiconi/WanderingSword-Voice/releases/latest)**　·　**[安装说明](#安装)**　·　**[反馈问题](https://github.com/Diconiconi/WanderingSword-Voice/issues)**
 
-**[下载配音包](https://github.com/Diconiconi/WanderingSword-Voice/releases) · [分卷合并方法](tools/README.md) · [反馈问题](https://github.com/Diconiconi/WanderingSword-Voice/issues)**
+这是为《逸剑风云决》制作的非官方 AI 国语配音模组，想还原九十年代港剧里武侠对白的味道。支持语音连播、手动切句、独立音量、播放倍速和三套界面主题。
 
-适配 Windows 64 位、Steam 游戏 1.24.32。游戏需另行购买和安装。播放在本地完成，玩家无需安装 Python、语音模型或单独的解码器。
+本版已为 **43,951 个对白位置** 配音。日常对白使用 Fish Audio Drama 3，重要过场使用 Seed Audio。部分剧情和非对白提示仍然无声。
 
-## 选哪个包
+| 松壑 | 月渡 | 燕影 |
+| :---: | :---: | :---: |
+| ![松壑主题](docs/A.png) | ![月渡主题](docs/B.png) | ![燕影主题](docs/D.png) |
 
-0.1.6 收录 43,951 个独立配音位置。两个完整包的剧情覆盖相同，部分剧情和非对白提示仍然无声。
+## 下载
 
-| 下载项 | 大小 | 适用情况 |
-| --- | ---: | --- |
-| **Standard 标准版** | **2.85 GB** | 推荐首次安装。下载 2 个分卷和对应的合并工具 |
-| Lossless 无损版 | 15.69 GB | 希望保留原始 WAV。下载 9 个分卷和对应的合并工具 |
-| 0.1.5 → 0.1.6 Lossless 增量 | 439 MB | 已安装本项目 0.1.5 无损版。直接解压单个 ZIP |
+适配 Windows 64 位、Steam 版 1.24.32。请先安装游戏。语音在本地播放，已内置解码器，无需下载模型。
 
-标准版使用 Opus，L1、L2、L3 的目标码率分别为 96、80、64 kbps。Seed 整场和需要保留切分区间的录音仍为无损 WAV。
+**请把下面三个文件下载到同一文件夹，保留原文件名。** 两个分卷合计约 2.85 GB，安装后约占 3.14 GB。合并和解压还需要临时空间。
 
-## 安装和更新
+| 必下文件 | 用途 |
+| --- | --- |
+| [① 标准版第一卷](https://github.com/Diconiconi/WanderingSword-Voice/releases/download/v0.1.6/WS-0.1.6-Standard.zip.001) | `WS-0.1.6-Standard.zip.001` |
+| [② 标准版第二卷](https://github.com/Diconiconi/WanderingSword-Voice/releases/download/v0.1.6/WS-0.1.6-Standard.zip.002) | `WS-0.1.6-Standard.zip.002` |
+| [③ 合并工具](https://github.com/Diconiconi/WanderingSword-Voice/releases/download/v0.1.6/WS-0.1.6-Standard-join.zip) | `WS-0.1.6-Standard-join.zip` |
 
-1. 退出游戏和配音设置。从 [Releases](https://github.com/Diconiconi/WanderingSword-Voice/releases) 选择一个版本。页面底部的 **Source code** 仅含源码。
-2. 完整包请将同版全部 `.zip.001`、`.zip.002` 等分卷和 `-join.zip` 放在同一目录，保留原文件名。只解压 `-join.zip`，运行其中的 `Join.cmd`，等待校验通过。请预留分卷、合并文件和解压文件所需空间。
-3. 完整解压合并后的 ZIP，保留程序与“资源”文件夹的相对位置。双击“安装配音.exe”，确认检测到的 Steam 游戏目录。使用增量包时双击“更新配音.exe”。
-4. 完成后从 Steam 正常启动游戏。程序运行期间请勿强制关闭安装器。
+GitHub 的 **Code → Download ZIP** 和 **Source code** 只含源码。玩家只需上表中的三个文件。
 
-切换标准版与无损版前请记下偏好，用当前已安装版本的“卸载配音.exe”卸载。遇到版本不匹配提示时，请检查版本和音质，避免手动覆盖游戏目录。已有其他 UE4SS 模组的玩家请先确认兼容性。
+## 安装
 
-## 在游戏中使用
+1. 只解压 **合并工具**，双击解压出的 `Join.cmd`。等待分卷校验和合并完成。
+2. 完整解压新生成的 `WS-0.1.6-Standard.zip`。保留程序和“资源”文件夹的相对位置。
+3. 退出游戏和配音设置，运行 **安装配音.exe**，确认自动检测到的 Steam 游戏目录，点击“安装配音”。
+4. 安装完成后，从 Steam 正常启动游戏。已有存档可以继续使用。
+
+合并失败请参阅[分卷说明](tools/README.md)。如果已装其他版本，先记下偏好，再使用原版本的卸载程序移除配音。已有其他 UE4SS 模组的玩家请先确认兼容性，遇到冲突提示时不要手动覆盖文件。
+
+卸载时先退出游戏与设置面板，再运行本版的 **卸载配音.exe**。
+
+## 游戏内使用
 
 | 操作 | 功能 |
 | --- | --- |
@@ -36,16 +44,29 @@
 | Ctrl + F7 | 检测连播状态，不推进剧情 |
 | Ctrl + F8 | 开关配音连播 |
 
-请先关闭游戏自带的自动播放。配音连播会等待当前语音播完，遇到选项、战斗、菜单、切窗、缺音和无法确认的剧情分支会暂停。段末或暂停时可手动继续。新版音量 100% 对应旧版 70%，游戏音乐不变。
+使用配音连播前，请先关闭游戏自带的自动播放。连播会等待当前语音播完，遇到选项、战斗、菜单、切窗、缺音或无法确认的剧情分支会暂停。段末或暂停时请手动继续。游戏音乐不变。
 
 ## 反馈
 
-项目由业余时间维护，尚未逐句在游戏里听完。遇到无声、串句、情绪不自然或连播异常，欢迎在 [Issues](https://github.com/Diconiconi/WanderingSword-Voice/issues) 写下游戏版本、配音版本、任务或地点、角色、屏幕字幕和当时的操作。请勿上传存档、未经处理的日志或个人信息。
+我利用工作之余制作了这个模组，做了整体审核，还没能在游戏里逐句听完。遇到无声、串句、情绪不自然或连播异常，欢迎在 [Issues](https://github.com/Diconiconi/WanderingSword-Voice/issues) 留下任务或地点、角色、屏幕字幕和当时的操作。请勿上传存档、未经处理的日志或个人信息。
 
-感谢参与试听、校对和反馈的每一位玩家。
+感谢每一位帮忙试听、校对、反馈的玩家。祝大家江湖之行愉快！
 
-## 开发和许可
+<details>
+<summary>开发、构建与许可</summary>
 
-仓库提供游戏端代码、设置界面、安装器和离线测试。配音成品在 Releases 单独提供，仓库不包含游戏本体、完整台本、训练样本或模型权重。
+仓库提供游戏端代码、设置界面、安装器和离线测试。配音包通过 Releases 提供。仓库不包含游戏本体、完整台本、参考音频或模型权重。
+
+在具备 .NET Framework 4.x 的 64 位 Windows 上，从项目根目录使用 PowerShell。默认构建可独立运行的界面演示，不启动游戏。
+
+```powershell
+.\build.ps1
+.\build.ps1 -CompileOnly
+.\tests\run.ps1 -SkipUI
+```
+
+Python 环境已安装 `lupa` 时，可运行 `python -B .\tests\test_lua.py` 做离线连播测试。维护者构建完整客户端还需要与发行版一致的清单和资源目录，详见 [build.ps1](build.ps1)。
 
 原创代码按 [MIT 许可证](LICENSE) 开源。游戏、角色、商标、语音成品和第三方组件各自保留原有权利。详见 [第三方说明](docs/NOTICE.md)。本项目与游戏官方无隶属关系。
+
+</details>
