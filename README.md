@@ -4,24 +4,28 @@
 
 为《逸剑风云决》加入九十年代港剧武侠风格的 AI 国语对白。安装一次，以后从 Steam 启动游戏，遇到已配音的对白就会自动出声。支持旧存档、语音连播和手动切句。
 
-**标准版 0.1.6**　｜　Windows 64 位　｜　Steam 版 1.24.32　｜　43,951 个对白位置
+**标准版 0.1.7**　｜　Windows 64 位　｜　Steam 版 1.24.32　｜　44,186 个对白位置
+
+本次补入 14 组剧情的 235 条录音，覆盖 277 处对白和发声，包括《山洞大战》《少林诡夜》《决战长生殿》和《塞外风光》。
 
 ## 下载
 
-请先安装游戏。下表中的 **三个文件都要下载**，放在同一文件夹，保留原文件名。下载量约 2.85 GB，安装后约占 3.14 GB，合并和解压还需临时空间。
+如果你拿到的是网盘分享的单个 0.1.7 标准版 ZIP，直接完整解压，从下方安装步骤 3 开始。
+
+从 GitHub 下载时，下表中的 **三个文件都要下载**，放在同一文件夹，保留原文件名。下载量约 2.93 GB，安装后约占 3.25 GB，合并和解压还需临时空间。
 
 | 点击下载 | 大小 | 文件名 |
 | --- | ---: | --- |
-| [第一卷](https://github.com/Diconiconi/WanderingSword-Voice/releases/download/v0.1.6/WS-0.1.6-Standard.zip.001) | 1.52 GB | `WS-0.1.6-Standard.zip.001` |
-| [第二卷](https://github.com/Diconiconi/WanderingSword-Voice/releases/download/v0.1.6/WS-0.1.6-Standard.zip.002) | 1.33 GB | `WS-0.1.6-Standard.zip.002` |
-| [合并工具](https://github.com/Diconiconi/WanderingSword-Voice/releases/download/v0.1.6/WS-0.1.6-Standard-join.zip) | 4 KB | `WS-0.1.6-Standard-join.zip` |
+| [第一卷](https://github.com/Diconiconi/WanderingSword-Voice/releases/download/v0.1.7/WS-0.1.7-Standard.zip.001) | 1.52 GB | `WS-0.1.7-Standard.zip.001` |
+| [第二卷](https://github.com/Diconiconi/WanderingSword-Voice/releases/download/v0.1.7/WS-0.1.7-Standard.zip.002) | 1.41 GB | `WS-0.1.7-Standard.zip.002` |
+| [合并工具](https://github.com/Diconiconi/WanderingSword-Voice/releases/download/v0.1.7/WS-0.1.7-Standard-join.zip) | 4 KB | `WS-0.1.7-Standard-join.zip` |
 
 也可以从 [Releases](https://github.com/Diconiconi/WanderingSword-Voice/releases/latest) 下载。GitHub 的 **Code → Download ZIP** 和 **Source code** 只含开发代码。
 
 ## 安装
 
 1. **合并**　只解压 `-join.zip` 结尾的合并工具，双击其中的 `Join.cmd`，等待提示“校验通过”。
-2. **解压**　完整解压新生成的 `WS-0.1.6-Standard.zip`。请让“资源”文件夹和三个程序留在同一目录。
+2. **解压**　完整解压新生成的 `WS-0.1.7-Standard.zip`。请让“资源”文件夹和三个程序留在同一目录。
 3. **安装**　退出游戏和配音设置，双击 **安装配音.exe**，确认自动识别的游戏目录，点击“一键安装”。
 4. **启动**　安装完成后点击“启动游戏”，或从 Steam 启动。进入有配音的剧情即可试听，无需单独运行播放器。
 
@@ -53,7 +57,7 @@
 点击安装器中的文件夹图标，手动选择 Steam 库里的 `steamapps\common\Wandering Sword`。遇到版本不匹配或其他模组冲突的提示时，请勿手动覆盖游戏文件。
 
 **有的台词没声音，或说完就停了？**<br>
-本版仍有部分剧情、提示和纯发声未配音。连播遇到段末、选项、战斗、菜单、切窗、缺音或剧情分支会暂停，需要手动继续。它不会替你选择答案。
+目前还有少量未配音的对白和纯发声，部分提示按原游戏处理。连播遇到段末、选项、战斗、菜单、切窗、缺音或剧情分支会暂停，需要手动继续。它不会替你选择答案。
 
 ## 卸载
 
@@ -68,7 +72,7 @@
 <details>
 <summary>配音制作与音频规格</summary>
 
-日常对白使用 Fish Audio Drama 3，重要过场使用 Seed Audio。标准版的独立单句以 Opus 编码，L1、L2、L3 的目标码率分别为 96、80 和 64 kbps。Seed 整场与切片共用录音保留原始 WAV。语音在本地播放，已内置解码器，玩家无需安装 Python 或下载模型。
+日常对白使用 Fish Audio Drama 3，重要过场使用 Seed Audio。标准版中原有的独立单句以 Opus 编码，L1、L2、L3 的目标码率分别为 96、80 和 64 kbps。Seed 整场、切片共用录音和本次补入的 235 条 Drama 3 录音均保留原始 WAV。语音在本地播放，已内置解码器，玩家无需安装 Python 或下载模型。
 
 </details>
 

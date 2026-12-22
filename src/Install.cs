@@ -199,7 +199,7 @@ static class Install {
             baseline=Parse(compatible);
         if(installed && digest==current[Receipt].Hash)baseline=current;
 #if STANDARD
-        else if(installed)Require(!remove && baseline.Count>0 && digest==baseline[Receipt].Hash,"版本不匹配。此程序仅适用于 0.1.6 标准版。切换版本前，请用当前已安装版本的卸载程序移除原配音。");
+        else if(installed)Require(!remove && baseline.Count>0 && digest==baseline[Receipt].Hash,"版本不匹配。此程序仅适用于 "+Edition.Version.Replace("-lite","")+" 标准版。切换版本前，请用当前已安装版本的卸载程序移除原配音。");
 #else
         else if(installed)Require(!remove && baseline.Count>0 && digest==baseline[Receipt].Hash,"版本不匹配，请使用对应版本的更新或卸载程序。");
 #endif
