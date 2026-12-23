@@ -9,3 +9,6 @@
 *.ttf binary
 *.ico binary
 *.png binary
+/client/bridge/main.lua -text
+/client/bridge/UE4SS-settings.ini -text whitespace=cr-at-eol
+/client/使用说明.txt text eol=crlf

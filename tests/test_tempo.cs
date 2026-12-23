@@ -1,4 +1,4 @@
-// C# 5, compile with src/Tempo.cs and the unchanged Qingxu110.cs.
+// C# 5, compile with client/player/Tempo.cs and Qingxu110.cs.
 // All waveforms are in-memory numerical arrays. No audio device or game access.
 using System;
 using System.Diagnostics;

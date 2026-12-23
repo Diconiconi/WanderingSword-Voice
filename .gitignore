@@ -3,6 +3,7 @@
 /test-out/
 /versions/
 /package/
+/client/localbuild/
 /src/Themes/render-*/
 *.exe
 *.pdb

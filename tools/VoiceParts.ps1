@@ -164,7 +164,7 @@ function Join-VoiceArchive {
         [IO.File]::Delete($temporary)
         throw
     }
-    Write-Host "校验通过，请解压  $output" -ForegroundColor Green
+    Write-Host "校验通过。请打开逸剑配音管理器，选择这个 ZIP，无需解压  $output" -ForegroundColor Green
     Write-Host "SHA-256  $total"
 }
 
